@@ -1,0 +1,96 @@
+.vvs-itac-tray-move-main {
+    background: linear-gradient(160deg, #f4f6f8 0%, #e8edf2 100%);
+}
+
+.vvs-itac-tray-move-main-card {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.vvs-itac-tray-move-main-header {
+    margin-bottom: 14px;
+}
+
+.vvs-itac-tray-move-main-title {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.vvs-itac-tray-move-main-subtitle {
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #5b6470;
+}
+
+.vvs-itac-tray-move-main-move-button {
+    min-width: 180px;
+}
+
+.vvs-itac-tray-move-main-progress {
+    margin-top: 12px;
+    min-height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.vvs-itac-tray-move-error-dialog {
+    border-radius: 12px;
+    border: 1px solid rgba($neutral-dark-color, 0.22);
+    box-shadow: 0 8px 24px rgba($neutral-dark-color, 0.22);
+    overflow: hidden;
+    width: calc(100vw - 32px);
+    max-width: 460px;
+    min-width: 320px;
+    background: $neutral-light-color;
+}
+
+.vvs-itac-tray-move-error-dialog .x-dialogheader {
+    background: $neutral-light-color;
+    border-bottom: 1px solid rgba($neutral-dark-color, 0.18);
+    padding: 8px 14px;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+}
+
+.vvs-itac-tray-move-error-dialog .x-dialogtitle,
+.vvs-itac-tray-move-error-dialog .x-title {
+    color: $color;
+    font-weight: 700;
+    font-size: $font-size;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+    text-align: left;
+}
+
+.vvs-itac-tray-move-error-dialog .x-title-el {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.vvs-itac-tray-move-error-dialog .x-body-wrap-el > .x-body-el {
+    background: $neutral-light-color;
+    padding: 12px 14px;
+    min-height: 0;
+}
+
+.vvs-itac-tray-move-error-dialog .x-messagebox-text,
+.vvs-itac-tray-move-error-dialog .x-innerhtml {
+    color: mix($color, $highlight-color, 70%);
+    font-size: $font-size;
+    line-height: 1.5;
+    background: $neutral-light-color;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.vvs-itac-tray-move-error-dialog .x-toolbar {
+    border-top: 1px solid rgba($neutral-dark-color, 0.18);
+    padding: 8px 12px;
+    min-height: 48px;
+}
